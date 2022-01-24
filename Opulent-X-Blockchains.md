@@ -1,1 +1,1 @@
-Welcome to the docs wiki!
+Opulent-X Blockchains is a realm of Ethereum Layer 2 networks commissioned for robust Inter-Chain Asset Management(ICAM) ; Internet of Everything (IoE); and Innovative Blockchain Integration (BIT). Thus, helping you significantly to synergize your Crypto Investment, Business Operation and Innovations respectively.
